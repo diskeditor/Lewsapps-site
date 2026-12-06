@@ -125,6 +125,23 @@
     "support": "https://lewsapps.com/gauge-support.html"
   },
   {
+    "id": "pink",
+    "name": "Pink",
+    "kind": "Mac app",
+    "color": "#9b6dff",
+    "tagline": "Pink noise test generator",
+    "summary": "A pink noise test generator for checking speakers and signal paths, with an On button for every output channel.",
+    "features": [
+      "An On button for each channel of the output device",
+      "Level from -60 to -10 dBFS, All On / All Off",
+      "Solo and step through channels by hand or automatically"
+    ],
+    "version": "1.0",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Pink-Installer.pkg",
+    "download_label": "Download",
+    "support": "mailto:lew@parabolicny.com?subject=Pink%20Support"
+  },
+  {
     "id": "neural",
     "name": "Neural",
     "kind": "Pro Tools plug-in",
