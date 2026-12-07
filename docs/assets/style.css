@@ -295,8 +295,8 @@ footer.site .foot-disc { display: block; font-size: 11.5px; color: var(--muted);
 .bar-title .bar-sub { pointer-events: auto; } .bar-title a.bar-sub:hover { color: var(--purple); text-decoration: underline; }
 
 /* Feedback button + panel */
-nav.top .fb-open { font: inherit; font-size: 14px; font-weight: 600; color: var(--purple-o); background: none; border: 1px solid color-mix(in srgb, var(--purple-o) 45%, transparent); padding: 7px 12px; border-radius: 9px; cursor: pointer; }
-nav.top .fb-open:hover { color: var(--text); background: var(--raised); }
+nav.top .fb-open { font: inherit; font-size: 14px; font-weight: 600; color: #fff; background-color: var(--purple); background-image: var(--hi); border: 1px solid var(--purple-o); padding: 7px 12px; border-radius: 9px; cursor: pointer; box-shadow: var(--edge), 0 4px 8px rgba(0,0,0,.45), 0 0 14px rgba(124,77,255,.5); }
+nav.top .fb-open:hover { color: #fff; background-color: var(--purple-o); }
 @media (max-width: 1180px) { .bar-title { display: none; } }
 .fb-back { position: fixed; inset: 0; z-index: 50; background: rgba(6,7,9,.66); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 20px; }
 .fb-back[hidden] { display: none; }
