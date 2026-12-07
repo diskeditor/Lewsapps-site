@@ -18,40 +18,22 @@
     "support": "../cone-support.html"
   },
   {
-    "id": "cone-visualizer",
-    "name": "Cone Visualizer",
-    "kind": "Mac app",
+    "id": "channel",
+    "name": "Channel",
+    "kind": "Pro Tools plug-in",
     "color": "#9b6dff",
-    "tagline": "Sound as art",
-    "summary": "An artistic representation of sound, from Cone. Watch your audio come to life, or use it as a screen saver.",
+    "tagline": "The whole channel strip in one insert",
+    "summary": "A complete processing chain for Pro Tools in a single insert: EQ, compressor and de-esser, tuned for dialogue and post.",
     "features": [
-      "Artistic, moving visuals drawn from your sound",
-      "Works as a screen saver",
-      "Companion to Cone"
+      "EQ",
+      "Compressor",
+      "De-esser",
+      "Tuned for dialogue and post"
     ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Cone-Visualizer-Installer.pkg",
+    "version": "1.9.1",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Channel-Installer.pkg",
     "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Cone%20Visualizer%20Support"
-  },
-  {
-    "id": "paddle",
-    "name": "Paddle",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "PEC/Direct controller for Pro Tools",
-    "summary": "Arming and input/output switching for Pro Tools, with routing of arming to one or many print master tracks.",
-    "features": [
-      "PEC/Direct switching and arming",
-      "Route arming to one or many print masters",
-      "iPad interface over the local network",
-      "As many computers or iPads as you need",
-      "Finds Pro Tools automatically"
-    ],
-    "version": "1.61",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Paddle-Installer.pkg",
-    "download_label": "Download",
-    "support": "https://lewsapps.com/paddle-support.html"
+    "support": "https://lewsapps.com/channel-support.html"
   },
   {
     "id": "conduit",
@@ -72,40 +54,21 @@
     "support": "https://lewsapps.com/conduit-support.html"
   },
   {
-    "id": "silencer",
-    "name": "Silencer",
+    "id": "neural",
+    "name": "Neural",
     "kind": "Pro Tools plug-in",
     "color": "#9b6dff",
-    "tagline": "Mute or dim, by key or MIDI",
-    "summary": "Mute or dim a track from a keystroke or MIDI command, with latch or momentary modes and toggle and reverse combinations.",
+    "tagline": "Neural noise reduction",
+    "summary": "Neural-network noise reduction for dialogue. Pull the noise down and keep the voice clean and natural.",
     "features": [
-      "Mute or dim",
-      "Keystroke or MIDI trigger",
-      "Latch or momentary",
-      "Toggle and reverse combinations"
+      "Neural-network noise reduction engine",
+      "Noise Level control in dB, with a separate Dialogue control",
+      "Built for dialogue, voice-over and ADR"
     ],
-    "version": "1.0.4",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Silencer-Installer.pkg",
+    "version": "1.0",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Neural-Installer.pkg",
     "download_label": "Download",
-    "support": "https://lewsapps.com/silencer-support.html"
-  },
-  {
-    "id": "channel",
-    "name": "Channel",
-    "kind": "Pro Tools plug-in",
-    "color": "#9b6dff",
-    "tagline": "The whole channel strip in one insert",
-    "summary": "A complete processing chain for Pro Tools in a single insert: EQ, compressor and de-esser, tuned for dialogue and post.",
-    "features": [
-      "EQ",
-      "Compressor",
-      "De-esser",
-      "Tuned for dialogue and post"
-    ],
-    "version": "1.9.1",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Channel-Installer.pkg",
-    "download_label": "Download",
-    "support": "https://lewsapps.com/channel-support.html"
+    "support": "mailto:lew@parabolicny.com?subject=Neural%20Support"
   },
   {
     "id": "gauge",
@@ -143,40 +106,6 @@
     "support": "mailto:lew@parabolicny.com?subject=Measure%20Support"
   },
   {
-    "id": "pink",
-    "name": "Pink",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "Pink noise test generator",
-    "summary": "A pink noise test generator for checking speakers and signal paths, with an On button for every output channel.",
-    "features": [
-      "An On button for each channel of the output device",
-      "Level from -60 to -10 dBFS, All On / All Off",
-      "Solo and step through channels by hand or automatically"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Pink-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Pink%20Support"
-  },
-  {
-    "id": "neural",
-    "name": "Neural",
-    "kind": "Pro Tools plug-in",
-    "color": "#9b6dff",
-    "tagline": "Neural noise reduction",
-    "summary": "Neural-network noise reduction for dialogue. Pull the noise down and keep the voice clean and natural.",
-    "features": [
-      "Neural-network noise reduction engine",
-      "Noise Level control in dB, with a separate Dialogue control",
-      "Built for dialogue, voice-over and ADR"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Neural-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Neural%20Support"
-  },
-  {
     "id": "chamber",
     "name": "Chamber",
     "kind": "Pro Tools plug-in",
@@ -192,6 +121,77 @@
     "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Chamber-Installer.pkg",
     "download_label": "Download",
     "support": "mailto:lew@parabolicny.com?subject=Chamber%20Support"
+  },
+  {
+    "id": "paddle",
+    "name": "Paddle",
+    "kind": "Mac app",
+    "color": "#9b6dff",
+    "tagline": "PEC/Direct controller for Pro Tools",
+    "summary": "Arming and input/output switching for Pro Tools, with routing of arming to one or many print master tracks.",
+    "features": [
+      "PEC/Direct switching and arming",
+      "Route arming to one or many print masters",
+      "iPad interface over the local network",
+      "As many computers or iPads as you need",
+      "Finds Pro Tools automatically"
+    ],
+    "version": "1.61",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Paddle-Installer.pkg",
+    "download_label": "Download",
+    "support": "https://lewsapps.com/paddle-support.html"
+  },
+  {
+    "id": "cone-visualizer",
+    "name": "Cone Visualizer",
+    "kind": "Mac app",
+    "color": "#9b6dff",
+    "tagline": "Sound as art",
+    "summary": "An artistic representation of sound, from Cone. Watch your audio come to life, or use it as a screen saver.",
+    "features": [
+      "Artistic, moving visuals drawn from your sound",
+      "Works as a screen saver",
+      "Companion to Cone"
+    ],
+    "version": "1.0",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Cone-Visualizer-Installer.pkg",
+    "download_label": "Download",
+    "support": "mailto:lew@parabolicny.com?subject=Cone%20Visualizer%20Support"
+  },
+  {
+    "id": "silencer",
+    "name": "Silencer",
+    "kind": "Pro Tools plug-in",
+    "color": "#9b6dff",
+    "tagline": "Mute or dim, by key or MIDI",
+    "summary": "Mute or dim a track from a keystroke or MIDI command, with latch or momentary modes and toggle and reverse combinations.",
+    "features": [
+      "Mute or dim",
+      "Keystroke or MIDI trigger",
+      "Latch or momentary",
+      "Toggle and reverse combinations"
+    ],
+    "version": "1.0.4",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Silencer-Installer.pkg",
+    "download_label": "Download",
+    "support": "https://lewsapps.com/silencer-support.html"
+  },
+  {
+    "id": "pink",
+    "name": "Pink",
+    "kind": "Mac app",
+    "color": "#9b6dff",
+    "tagline": "Pink noise test generator",
+    "summary": "A pink noise test generator for checking speakers and signal paths, with an On button for every output channel.",
+    "features": [
+      "An On button for each channel of the output device",
+      "Level from -60 to -10 dBFS, All On / All Off",
+      "Solo and step through channels by hand or automatically"
+    ],
+    "version": "1.0",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Pink-Installer.pkg",
+    "download_label": "Download",
+    "support": "mailto:lew@parabolicny.com?subject=Pink%20Support"
   },
   {
     "id": "ferry",
