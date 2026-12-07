@@ -71,6 +71,40 @@
     "support": "mailto:lew@parabolicny.com?subject=Neural%20Support"
   },
   {
+    "id": "fill",
+    "name": "Fill",
+    "kind": "Pro Tools plug-in",
+    "color": "#9b6dff",
+    "tagline": "Room tone from dialogue",
+    "summary": "Room tone from a dialogue region in AudioSuite. Fill takes the words out and gives you the room's own steady air tone.",
+    "features": [
+      "Tone only: steady air tone, without words or movement",
+      "Tone with movement: keeps the room, fills the words with its own pauses",
+      "Mono to 7.1.4, AudioSuite"
+    ],
+    "version": "1.0",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Fill-Installer.pkg",
+    "download_label": "Download",
+    "support": "mailto:lew@parabolicny.com?subject=Fill%20Support"
+  },
+  {
+    "id": "dehum",
+    "name": "Dehum",
+    "kind": "Pro Tools plug-in",
+    "color": "#9b6dff",
+    "tagline": "Hum removal without notches",
+    "summary": "Mains hum removal in AudioSuite without notch filters, so without comb filtering. Finds the exact hum frequency and every harmonic before it starts.",
+    "features": [
+      "Auto, 50 or 60 Hz, follows 59.94 and drifting mains",
+      "Leaves the voice's own harmonics untouched",
+      "Hum Level, up to 60 harmonics, mono to 7.1.4"
+    ],
+    "version": "1.0",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Dehum-Installer.pkg",
+    "download_label": "Download",
+    "support": "mailto:lew@parabolicny.com?subject=Dehum%20Support"
+  },
+  {
     "id": "gauge",
     "name": "Gauge",
     "kind": "Pro Tools plug-in",

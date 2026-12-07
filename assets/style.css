@@ -283,8 +283,8 @@ header.site .wrap { position: relative; }
 .libs .lib .btn.primary { background-color: color-mix(in srgb, var(--c) 45%, #1b1e23); border-color: var(--c); box-shadow: var(--edge), var(--lift), 0 0 14px color-mix(in srgb, var(--c) 40%, transparent); }
 p.fine { font-size: 13px; color: var(--muted); margin: 28px 0 40px; }
 /* two centred rows of cards */
-.grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: 1364px; margin-left: auto; margin-right: auto; }
-.grid > .app { flex: 0 0 160px; width: 160px; padding-left: 10px; padding-right: 10px; }
+.grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: 1272px; margin-left: auto; margin-right: auto; }
+.grid > .app { flex: 0 0 202px; width: 202px; padding-left: 12px; padding-right: 12px; }
 .grid .app > p { font-size: 13px; line-height: 1.5; }
 .grid .app h3 { font-size: 16px; }
 .grid .app .kind { font-size: 9px; letter-spacing: .08em; }
@@ -312,3 +312,4 @@ nav.top .fb-open:hover { color: #fff; background-color: var(--purple-o); }
 .fb-x { position: absolute; top: 10px; right: 14px; background: none; border: 0; color: var(--muted); font-size: 26px; cursor: pointer; line-height: 1; }
 .fb-x:hover { color: var(--text); }
 .fb-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.btn.copy-link.copied { color: #8de0a8; border-color: #3f9a62; }

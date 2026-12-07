@@ -148,6 +148,27 @@ def download_buttons(a, cls):
         for d in items)
 
 
+def copy_link_buttons(a):
+    """'Copy download link' next to Download on the info page, to send someone one app's installer."""
+    items = a.get("downloads") or [{"label": a["download_label"], "url": a["download"]}]
+    many = len(items) > 1
+    return "\n      ".join(
+        f'<button type="button" class="btn copy-link" data-url="{e(d["url"])}" onclick="copyLink(this)">'
+        f'Copy download link{(" (" + e(d["label"]) + ")") if many else ""}</button>'
+        for d in items) + COPY_SCRIPT
+
+
+COPY_SCRIPT = """
+<script>
+function copyLink(b){
+  var u=b.getAttribute('data-url'), t=b.textContent;
+  function done(){b.textContent='Link copied';b.classList.add('copied');setTimeout(function(){b.textContent=t;b.classList.remove('copied');},1800);}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(done,function(){prompt('Copy this link:',u);});}
+  else{var x=document.createElement('textarea');x.value=u;document.body.appendChild(x);x.select();try{document.execCommand('copy');done();}catch(err){prompt('Copy this link:',u);}x.remove();}
+}
+</script>"""
+
+
 def free_irs_card():
     """A card (not an app) pointing to free impulse-response libraries for Chamber, next to Chamber's card."""
     fake = {"id": "free-irs", "color": FREE_IRS_COLOR, "name": "IRs"}
@@ -274,6 +295,7 @@ def build_app(a):
     <p class="summary">{e(a['summary'])}</p>
     <div class="actions">
       {download_buttons(a, 'btn primary')}
+      {copy_link_buttons(a)}
       <a class="btn" href="{e(a['support'])}">Support</a>{'<a class="btn" href="../free-irs.html">IRs</a>' if a['id'] == 'chamber' else ''}
     </div>
   </div>
