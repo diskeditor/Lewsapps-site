@@ -17,6 +17,7 @@
   <a class="brand" href="index.html"><img src="assets/logo.webp" alt="Lew's Apps" height="34"> <small class="from-p">from <img class="parabolic" src="assets/parabolic-logo.png" alt="Parabolic" width="600" height="146"></small></a>
   
   <nav class="top">
+    <button type="button" class="btn sm primary fb-open" onclick="fbOpen()">Please give feedback</button>
     <a href="index.html#support">Support</a>
     <a href="index.html#disclaimer">Disclaimer</a>
     <a class="hide-sm" href="index.html#privacy">Privacy</a>
@@ -196,5 +197,41 @@
   <span class="foot-p"><img class="parabolic" src="assets/parabolic-logo.png" alt="Parabolic" width="600" height="146"> © 2026 Parabolic · New York</span>
   <nav><a href="index.html#support">Support</a><a href="index.html#privacy">Privacy</a><a href="index.html#disclaimer">Disclaimer</a><a href="mailto:lew@parabolicny.com">Contact</a></nav>
 </div></footer>
+<div class="fb-back" id="fb" hidden onclick="if(event.target===this)fbClose()">
+  <form class="card fb-panel" onsubmit="return fbSend(event)">
+    <button type="button" class="fb-x" onclick="fbClose()" aria-label="Close">×</button>
+    <h2>Please give feedback</h2>
+    <p class="fb-note">Ideas, problems, anything. It goes straight to Lew.</p>
+    <label>Your name<input name="name" autocomplete="name"></label>
+    <label>Your e-mail<input name="email" type="email" autocomplete="email" required></label>
+    <label>About<select name="app"><option>General</option><option>Cone</option><option>Cone Visualizer</option><option>Paddle</option><option>Conduit</option><option>Silencer</option><option>Channel</option><option>Gauge</option><option>Measure</option><option>Pink</option><option>Neural</option><option>Chamber</option><option>Ferry</option><option>Trigger</option><option>Shuttle</option><option>The website</option></select></label>
+    <label>Message<textarea name="message" rows="6" required></textarea></label>
+    <input name="website" class="fb-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fb-row"><span class="fb-status" id="fb-status"></span><button class="btn primary" type="submit" id="fb-send">Send</button></div>
+  </form>
+</div>
+<script>
+function fbOpen(){document.getElementById('fb').hidden=false;document.getElementById('fb-status').textContent='';document.querySelector('#fb [name=email]').focus();}
+function fbClose(){document.getElementById('fb').hidden=true;}
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape')fbClose();});
+async function fbSend(ev){
+  ev.preventDefault();
+  var f=ev.target, st=document.getElementById('fb-status'), b=document.getElementById('fb-send');
+  var d={name:f.name.value.trim(),email:f.email.value.trim(),app:f.app.value,message:f.message.value.trim(),website:f.website.value,page:location.href};
+  if(d.website)return false;
+  b.disabled=true; st.textContent='Sending…';
+  try{
+    var r=await fetch('https://slate.parabolicny.com/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+    if(!r.ok)throw new Error(r.status);
+    st.textContent='Thanks! Your feedback was sent.'; f.message.value='';
+    setTimeout(fbClose,2200);
+  }catch(err){
+    st.textContent='Opening your e-mail app instead…';
+    var body='From: '+d.name+' <'+d.email+'>\nAbout: '+d.app+'\n\n'+d.message;
+    location.href='mailto:lew@parabolicny.com?subject='+encodeURIComponent('Feedback: '+d.app)+'&body='+encodeURIComponent(body);
+  }finally{b.disabled=false;}
+  return false;
+}
+</script>
 </body>
 </html>

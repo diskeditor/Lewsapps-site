@@ -15,6 +15,9 @@ FREE_IRS_COLOR = "#5fd1bd"
 REQ = "macOS 13 Ventura or later · Apple silicon or Intel"
 CONTACT = "lew@parabolicny.com"
 YEAR = 2026
+# Feedback panel: sends to the Slate server, which mails Lew through its Brevo account.
+# If that isn't reachable, the panel falls back to opening a ready-filled e-mail.
+FEEDBACK_URL = "https://slate.parabolicny.com/api/feedback"
 
 S = 'fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"'
 GLYPHS = {
@@ -59,6 +62,7 @@ def page(title, body, depth=0, desc="Pro Tools plug-ins and Mac apps for post pr
   <a class="brand" href="{up}index.html"><img src="{up}assets/logo.webp" alt="Lew's Apps" height="34"> <small class="from-p">from <img class="parabolic" src="{up}assets/parabolic-logo.png" alt="Parabolic" width="600" height="146"></small></a>
   {mid}
   <nav class="top">
+    <button type="button" class="btn sm primary fb-open" onclick="fbOpen()">Please give feedback</button>
     <a href="{up}index.html#support">Support</a>
     <a href="{up}index.html#disclaimer">Disclaimer</a>
     <a class="hide-sm" href="{up}index.html#privacy">Privacy</a>
@@ -69,9 +73,50 @@ def page(title, body, depth=0, desc="Pro Tools plug-ins and Mac apps for post pr
   <span class="foot-p"><img class="parabolic" src="{up}assets/parabolic-logo.png" alt="Parabolic" width="600" height="146"> © {YEAR} Parabolic · New York</span>
   <nav><a href="{up}index.html#support">Support</a><a href="{up}index.html#privacy">Privacy</a><a href="{up}index.html#disclaimer">Disclaimer</a><a href="mailto:{CONTACT}">Contact</a></nav>
 </div></footer>
+{feedback_panel()}
 </body>
 </html>
 """
+
+
+def feedback_panel():
+    opts = "".join(f'<option>{e(a["name"])}</option>' for a in APPS)
+    return f"""<div class="fb-back" id="fb" hidden onclick="if(event.target===this)fbClose()">
+  <form class="card fb-panel" onsubmit="return fbSend(event)">
+    <button type="button" class="fb-x" onclick="fbClose()" aria-label="Close">×</button>
+    <h2>Please give feedback</h2>
+    <p class="fb-note">Ideas, problems, anything. It goes straight to Lew.</p>
+    <label>Your name<input name="name" autocomplete="name"></label>
+    <label>Your e-mail<input name="email" type="email" autocomplete="email" required></label>
+    <label>About<select name="app"><option>General</option>{opts}<option>The website</option></select></label>
+    <label>Message<textarea name="message" rows="6" required></textarea></label>
+    <input name="website" class="fb-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fb-row"><span class="fb-status" id="fb-status"></span><button class="btn primary" type="submit" id="fb-send">Send</button></div>
+  </form>
+</div>
+<script>
+function fbOpen(){{document.getElementById('fb').hidden=false;document.getElementById('fb-status').textContent='';document.querySelector('#fb [name=email]').focus();}}
+function fbClose(){{document.getElementById('fb').hidden=true;}}
+document.addEventListener('keydown',function(ev){{if(ev.key==='Escape')fbClose();}});
+async function fbSend(ev){{
+  ev.preventDefault();
+  var f=ev.target, st=document.getElementById('fb-status'), b=document.getElementById('fb-send');
+  var d={{name:f.name.value.trim(),email:f.email.value.trim(),app:f.app.value,message:f.message.value.trim(),website:f.website.value,page:location.href}};
+  if(d.website)return false;
+  b.disabled=true; st.textContent='Sending…';
+  try{{
+    var r=await fetch('{FEEDBACK_URL}',{{method:'POST',headers:{{'Content-Type':'application/json'}},body:JSON.stringify(d)}});
+    if(!r.ok)throw new Error(r.status);
+    st.textContent='Thanks! Your feedback was sent.'; f.message.value='';
+    setTimeout(fbClose,2200);
+  }}catch(err){{
+    st.textContent='Opening your e-mail app instead…';
+    var body='From: '+d.name+' <'+d.email+'>\\nAbout: '+d.app+'\\n\\n'+d.message;
+    location.href='mailto:{CONTACT}?subject='+encodeURIComponent('Feedback: '+d.app)+'&body='+encodeURIComponent(body);
+  }}finally{{b.disabled=false;}}
+  return false;
+}}
+</script>"""
 
 
 def shot(a, up=""):
