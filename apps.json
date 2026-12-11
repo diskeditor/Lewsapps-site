@@ -228,6 +228,24 @@
     "support": "mailto:lew@parabolicny.com?subject=Pink%20Support"
   },
   {
+    "id": "specs",
+    "name": "Specs",
+    "kind": "Mac app",
+    "color": "#9b6dff",
+    "tagline": "Video file inspector",
+    "summary": "Drop in a video file and see its specs at a glance: codec, resolution, frame rate, timecode, audio and more. Reads DNxHD/DNxHR, ProRes and MXF.",
+    "features": [
+      "Codec, resolution, frame rate, scan, colour and bit rate",
+      "Start timecode, drop/non-drop, reel and clip name",
+      "Audio tracks, channels, bit depth and sample rate",
+      "Copy Specs for one file or a whole list"
+    ],
+    "version": "1.2",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Specs-Installer.pkg",
+    "download_label": "Download",
+    "support": "mailto:lew@parabolicny.com?subject=Specs%20Support"
+  },
+  {
     "id": "ferry",
     "name": "Ferry",
     "kind": "Mac app",
