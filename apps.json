@@ -246,6 +246,24 @@
     "support": "mailto:lew@parabolicny.com?subject=Specs%20Support"
   },
   {
+    "id": "crop",
+    "name": "Crop",
+    "kind": "Mac app",
+    "color": "#9b6dff",
+    "tagline": "Trim a video without re-encoding",
+    "summary": "Set an In and Out and save a new, shorter file in the same format, with no re-encode and no quality loss. Works with DNx, ProRes and Avid MXF.",
+    "features": [
+      "DNxHD/DNxHR, ProRes, H.264 and HEVC in .mov/.mp4, plus Avid MXF",
+      "Frame-accurate for DNx and ProRes; keeps the original start timecode",
+      "Pro version with timecode fields and J/K/L; Crop Simple with drag handles",
+      "The new file is only as large as the part you keep"
+    ],
+    "version": "1.0.2",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Crop-Installer.pkg",
+    "download_label": "Download",
+    "support": "mailto:lew@parabolicny.com?subject=Crop%20Support"
+  },
+  {
     "id": "ferry",
     "name": "Ferry",
     "kind": "Mac app",
