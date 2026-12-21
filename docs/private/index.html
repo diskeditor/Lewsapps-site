@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private apps</title>
+<meta name="description" content="Private.">
+<meta property="og:title" content="Private apps">
+<meta property="og:description" content="Private.">
+<meta name="theme-color" content="#14161a">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../assets/logo.webp" alt="Lew's Apps" height="34"> <small class="from-p">from <img class="parabolic" src="../assets/parabolic-logo.png" alt="Parabolic" width="600" height="146"></small></a>
+  
+  <nav class="top">
+    <button type="button" class="fb-open" onclick="fbOpen()">Please give feedback</button>
+    <a href="../index.html#support">Support</a>
+    <a href="../index.html#disclaimer">Disclaimer</a>
+    <a class="hide-sm" href="../index.html#privacy">Privacy</a>
+  </nav>
+</div></header>
+<section class="pv-wrap">
+  <div class="card pv-lock" id="pv-lock">
+    <h1>Private apps</h1>
+    <p class="pv-note">This page is locked.</p>
+    <form onsubmit="return pvUnlock(event)">
+      <input type="password" id="pv-pw" autocomplete="current-password" aria-label="Password" required>
+      <label class="pv-remember"><input type="checkbox" id="pv-rem"> Remember on this computer</label>
+      <button class="btn primary" type="submit" id="pv-go">Unlock</button>
+      <div class="pv-err" id="pv-err"></div>
+    </form>
+  </div>
+  <div id="pv-open" hidden>
+    <div class="pv-bar"><h1>Private apps</h1><button type="button" class="btn sm" onclick="pvLock()">Lock</button></div>
+    <div class="grid" id="pv-grid"></div>
+  </div>
+</section>
+<script>
+var PV = {"v": 1, "iter": 600000, "salt": "zztk/yutcN0AAKHVA6psYw==", "iv": "hiuqEazZidY/xJOu", "ct": "esKrcu7TzypazMTIkwsr2kzayKpMwAhaoFrnoZxgT3QcLf1AXEPZhZxai2zG2e+Jb0fq1KODx4kMJMaJ"};
+function pvB(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0);});}
+async function pvKey(pw){
+  var base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',salt:pvB(PV.salt),iterations:PV.iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},true,['decrypt']);
+}
+async function pvOpen(key){
+  var plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:pvB(PV.iv)},key,pvB(PV.ct));
+  document.getElementById('pv-grid').innerHTML=new TextDecoder().decode(plain);
+  document.getElementById('pv-lock').hidden=true; document.getElementById('pv-open').hidden=false;
+}
+async function pvUnlock(ev){
+  ev.preventDefault();
+  var b=document.getElementById('pv-go'), err=document.getElementById('pv-err'); b.disabled=true; err.textContent='';
+  try{
+    var key=await pvKey(document.getElementById('pv-pw').value); await pvOpen(key);
+    if(document.getElementById('pv-rem').checked){
+      var raw=new Uint8Array(await crypto.subtle.exportKey('raw',key));
+      try{localStorage.setItem('pv-key',JSON.stringify({salt:PV.salt,k:btoa(String.fromCharCode.apply(null,raw))}));}catch(x){}
+    }
+    document.getElementById('pv-pw').value='';
+  }catch(x){err.textContent='That password didn\'t work.';}
+  finally{b.disabled=false;}
+  return false;
+}
+function pvLock(){try{localStorage.removeItem('pv-key');}catch(x){} location.reload();}
+(async function(){
+  try{
+    var s=JSON.parse(localStorage.getItem('pv-key')||'null');
+    if(s&&s.salt===PV.salt){var k=await crypto.subtle.importKey('raw',pvB(s.k),{name:'AES-GCM'},false,['decrypt']);await pvOpen(k);}
+  }catch(x){try{localStorage.removeItem('pv-key');}catch(y){}}
+  if(document.getElementById('pv-open').hidden)document.getElementById('pv-pw').focus();
+})();
+function copyLink(b){
+  var u=b.getAttribute('data-url'), t=b.textContent;
+  function done(){b.textContent='Link copied';b.classList.add('copied');setTimeout(function(){b.textContent=t;b.classList.remove('copied');},1800);}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(done,function(){prompt('Copy this link:',u);});}
+  else{prompt('Copy this link:',u);}
+}
+</script>
+<footer class="site"><div class="wrap">
+  <span class="foot-p"><img class="parabolic" src="../assets/parabolic-logo.png" alt="Parabolic" width="600" height="146"> © 2026 Parabolic · New York</span>
+  <nav><a href="../index.html#support">Support</a><a href="../index.html#privacy">Privacy</a><a href="../index.html#disclaimer">Disclaimer</a><a href="mailto:lew@parabolicny.com">Contact</a></nav>
+</div></footer>
+<div class="fb-back" id="fb" hidden onclick="if(event.target===this)fbClose()">
+  <form class="card fb-panel" onsubmit="return fbSend(event)">
+    <button type="button" class="fb-x" onclick="fbClose()" aria-label="Close">×</button>
+    <h2>Please give feedback</h2>
+    <p class="fb-note">Ideas, problems, anything. It goes straight to Lew.</p>
+    <label>Your name<input name="name" autocomplete="name"></label>
+    <label>Your e-mail<input name="email" type="email" autocomplete="email" required></label>
+    <label>About<select name="app"><option>General</option><option>Cone</option><option>Channel</option><option>Conduit</option><option>Neural</option><option>Fill</option><option>Dehum</option><option>Gauge</option><option>Measure</option><option>Chamber</option><option>Paddle</option><option>Cone Visualizer</option><option>Silencer</option><option>Pink</option><option>Specs</option><option>Crop</option><option>Ferry</option><option>Trigger</option><option>Shuttle</option><option>The website</option></select></label>
+    <label>Message<textarea name="message" rows="6" required></textarea></label>
+    <input name="website" class="fb-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fb-row"><span class="fb-status" id="fb-status"></span><button class="btn primary" type="submit" id="fb-send">Send</button></div>
+  </form>
+</div>
+<script>
+function fbOpen(){document.getElementById('fb').hidden=false;document.getElementById('fb-status').textContent='';document.querySelector('#fb [name=email]').focus();}
+function fbClose(){document.getElementById('fb').hidden=true;}
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape')fbClose();});
+async function fbSend(ev){
+  ev.preventDefault();
+  var f=ev.target, st=document.getElementById('fb-status'), b=document.getElementById('fb-send');
+  var d={name:f.name.value.trim(),email:f.email.value.trim(),app:f.app.value,message:f.message.value.trim(),website:f.website.value,page:location.href};
+  if(d.website)return false;
+  b.disabled=true; st.textContent='Sending…';
+  try{
+    var r=await fetch('https://slate.parabolicny.com/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+    if(!r.ok)throw new Error(r.status);
+    st.textContent='Thanks! Your feedback was sent.'; f.message.value='';
+    setTimeout(fbClose,2200);
+  }catch(err){
+    st.textContent='Opening your e-mail app instead…';
+    var body='From: '+d.name+' <'+d.email+'>\nAbout: '+d.app+'\n\n'+d.message;
+    location.href='mailto:lew@parabolicny.com?subject='+encodeURIComponent('Feedback: '+d.app)+'&body='+encodeURIComponent(body);
+  }finally{b.disabled=false;}
+  return false;
+}
+</script>
+</body>
+</html>

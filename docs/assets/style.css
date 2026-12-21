@@ -313,3 +313,17 @@ nav.top .fb-open:hover { color: #fff; background-color: var(--purple-o); }
 .fb-x:hover { color: var(--text); }
 .fb-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .btn.copy-link.copied { color: #8de0a8; border-color: #3f9a62; }
+
+/* Private apps page (lewsapps.com/private) */
+.pv-wrap { max-width: 1264px; margin: 0 auto; padding: 30px 20px 60px; }
+.pv-lock { max-width: 380px; margin: 60px auto; padding: 28px; text-align: center; }
+.pv-lock h1, .pv-bar h1 { margin: 0 0 6px; font-size: 24px; }
+.pv-note { color: var(--muted); margin: 0 0 18px; }
+.pv-lock form { display: flex; flex-direction: column; gap: 12px; }
+.pv-lock input[type=password] { font: inherit; font-size: 16px; color: var(--text); background: var(--well); border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; box-shadow: inset 0 2px 4px rgba(0,0,0,.5); text-align: center; }
+.pv-lock input[type=password]:focus { outline: none; border-color: var(--purple-o); box-shadow: 0 0 0 3px rgba(124,77,255,.25); }
+.pv-remember { font-size: 13px; color: var(--subtle); display: flex; gap: 8px; align-items: center; justify-content: center; }
+.pv-err { color: #ff8a8a; font-size: 14px; min-height: 18px; }
+.pv-bar { display: flex; align-items: center; justify-content: space-between; margin: 0 0 18px; }
+.pv-feats { text-align: left; margin: 0 0 10px; padding-left: 18px; font-size: 13px; color: var(--subtle); }
+.pv-empty { color: var(--muted); text-align: center; width: 100%; padding: 40px 0; }
