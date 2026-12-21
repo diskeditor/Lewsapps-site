@@ -41,7 +41,7 @@
   </div>
 </section>
 <script>
-var PV = {"v": 1, "iter": 600000, "salt": "zztk/yutcN0AAKHVA6psYw==", "iv": "hiuqEazZidY/xJOu", "ct": "esKrcu7TzypazMTIkwsr2kzayKpMwAhaoFrnoZxgT3QcLf1AXEPZhZxai2zG2e+Jb0fq1KODx4kMJMaJ"};
+var PV = {"v": 1, "iter": 600000, "salt": "wiCLK+Qb/w8HlhXNVUXJrQ==", "iv": "Qfy9w8sT9b+ANWlJ", "ct": "ouxxQ7zA11oGa3fMe1O6l1um7/29sDHzKbRYHy30mjP+NEOeiYv9oVv+4Jzl/fKM5VItPs0+vK4EGHty"};
 function pvB(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0);});}
 async function pvKey(pw){
   var base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
@@ -92,7 +92,7 @@ function copyLink(b){
     <p class="fb-note">Ideas, problems, anything. It goes straight to Lew.</p>
     <label>Your name<input name="name" autocomplete="name"></label>
     <label>Your e-mail<input name="email" type="email" autocomplete="email" required></label>
-    <label>About<select name="app"><option>General</option><option>Cone</option><option>Channel</option><option>Conduit</option><option>Neural</option><option>Fill</option><option>Dehum</option><option>Gauge</option><option>Measure</option><option>Chamber</option><option>Paddle</option><option>Cone Visualizer</option><option>Silencer</option><option>Pink</option><option>Specs</option><option>Crop</option><option>Ferry</option><option>Trigger</option><option>Shuttle</option><option>The website</option></select></label>
+    <label>About<select name="app"><option>General</option><option>Cone</option><option>Channel</option><option>Conduit</option><option>Neural</option><option>Fill</option><option>Gauge</option><option>Measure</option><option>Chamber</option><option>Paddle</option><option>Cone Visualizer</option><option>Silencer</option><option>Pink</option><option>Specs</option><option>Crop</option><option>Ferry</option><option>Trigger</option><option>Shuttle</option><option>The website</option></select></label>
     <label>Message<textarea name="message" rows="6" required></textarea></label>
     <input name="website" class="fb-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="fb-row"><span class="fb-status" id="fb-status"></span><button class="btn primary" type="submit" id="fb-send">Send</button></div>
