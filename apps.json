@@ -88,23 +88,6 @@
     "support": "mailto:lew@parabolicny.com?subject=Fill%20Support"
   },
   {
-    "id": "dehum",
-    "name": "Dehum",
-    "kind": "Pro Tools plug-in",
-    "color": "#9b6dff",
-    "tagline": "Hum removal without notches",
-    "summary": "Mains hum removal in AudioSuite without notch filters, so without comb filtering. Finds the exact hum frequency and every harmonic before it starts.",
-    "features": [
-      "Auto, 50 or 60 Hz, follows 59.94 and drifting mains",
-      "Leaves the voice's own harmonics untouched",
-      "Hum Level, up to 60 harmonics, mono to 7.1.4"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Dehum-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Dehum%20Support"
-  },
-  {
     "id": "gauge",
     "name": "Gauge",
     "kind": "Pro Tools plug-in",
