@@ -247,6 +247,37 @@
     "support": "mailto:lew@parabolicny.com?subject=Crop%20Support"
   },
   {
+    "id": "claudester",
+    "name": "Claudester",
+    "kind": "Mac + Windows app",
+    "color": "#9b6dff",
+    "tagline": "Your Claude chats, in order",
+    "summary": "Your claude.ai chats and tasks in alphabetical order or by date, with folders, search and an A–Z jump bar. What you pick opens right alongside.",
+    "features": [
+      "Chats and tasks A–Z or by date, with an A–Z jump bar",
+      "Your own folders and search",
+      "Archived items, chat deleting and CSV export",
+      "Runs on Mac and Windows; 3-day trial, then one licence per computer"
+    ],
+    "version": "2.1",
+    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Claudester-Installer.pkg",
+    "download_label": "Download",
+    "downloads": [
+      {
+        "label": "Mac",
+        "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Claudester-Installer.pkg"
+      },
+      {
+        "label": "Windows",
+        "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Claudester-Windows.exe"
+      }
+    ],
+    "req": "macOS 13 or later · Windows 10 or 11",
+    "requires": "macOS 13 Ventura or later, or Windows 10/11",
+    "runs_on": "Apple silicon, Intel or Windows PCs",
+    "support": "mailto:lew@parabolicny.com?subject=Claudester%20Support"
+  },
+  {
     "id": "ferry",
     "name": "Ferry",
     "kind": "Mac app",

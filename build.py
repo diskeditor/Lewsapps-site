@@ -131,7 +131,7 @@ def app_card(a):
   <div class="head">{icon(a)}<div><div class="kind">{e(a['kind'])}</div><h3>{e(a['name'])}</h3></div></div>
   {thumb}
   <p>{e(a['summary'])}</p>
-  <div class="req">{REQ}</div>
+  <div class="req">{e(a.get("req", REQ))}</div>
   <div class="actions">
     {download_buttons(a, 'btn primary sm')}
     <a class="btn sm" href="apps/{a['id']}.html">More info</a>{support_btn}
@@ -303,7 +303,7 @@ def build_app(a):
     <h3>Features</h3>
     <ul class="feat">{feats}</ul>
     <h3>Details</h3>
-    <dl class="meta"><dt>Version</dt><dd>{e(a['version'])}</dd><dt>Requires</dt><dd>macOS 13 Ventura or later</dd><dt>Runs on</dt><dd>Apple silicon or Intel</dd><dt>Type</dt><dd>{e(a['kind'])}</dd></dl>
+    <dl class="meta"><dt>Version</dt><dd>{e(a['version'])}</dd><dt>Requires</dt><dd>{e(a.get("requires", "macOS 13 Ventura or later"))}</dd><dt>Runs on</dt><dd>{e(a.get("runs_on", "Apple silicon or Intel"))}</dd><dt>Type</dt><dd>{e(a['kind'])}</dd></dl>
   </div>
 </div>
 {shot_html}
