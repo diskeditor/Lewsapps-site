@@ -307,7 +307,7 @@ def build_app(a):
   </div>
 </div>
 {shot_html}
-<section class="others"><div class="eyebrow" style="margin-bottom:12px">More apps</div><div class="row">{others}</div></section>
+{'' if a.get('hide_others') else '<section class="others"><div class="eyebrow" style="margin-bottom:12px">More apps</div><div class="row">' + others + '</div></section>'}
 </main>"""
     (OUT / "apps" / f"{a['id']}.html").write_text(
         page(f"{a['name']} — Lew's Apps", body, depth=1, desc=f"{a['name']}: {a['summary']}"))

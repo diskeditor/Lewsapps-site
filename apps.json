@@ -275,7 +275,8 @@
     "req": "macOS 13 or later · Windows 10 or 11",
     "requires": "macOS 13 Ventura or later, or Windows 10/11",
     "runs_on": "Apple silicon, Intel or Windows PCs",
-    "support": "mailto:lew@parabolicny.com?subject=Claudester%20Support"
+    "support": "mailto:lew@parabolicny.com?subject=Claudester%20Support",
+    "hide_others": true
   },
   {
     "id": "ferry",
