@@ -63,7 +63,7 @@
   "features": [
    "Send and Receiver plug-ins for Pro Tools, up to 64 channels on one link",
    "Free Receiver app plays the audio out any Mac",
-   "Network IO: a 64-in, 64-out sound device Pro Tools can use as its Playback Engine"
+   "Pro Tools Playback Engine: a 64-in, 64-out sound device for Pro Tools, sending and receiving over the network"
   ],
   "version": "0.3.8",
   "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Network-Plug-ins-Installer.pkg",
@@ -78,7 +78,7 @@
     "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Network-Receiver-Installer.pkg"
    },
    {
-    "label": "Network IO",
+    "label": "Pro Tools Playback Engine",
     "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Network-IO-Installer.pkg"
    }
   ],
