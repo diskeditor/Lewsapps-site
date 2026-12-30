@@ -70,7 +70,7 @@
   "download_label": "Download",
   "downloads": [
    {
-    "label": "Plug-ins",
+    "label": "Send/Receive Plug-ins",
     "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Network-Plug-ins-Installer.pkg"
    },
    {
