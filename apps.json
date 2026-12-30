@@ -1,332 +1,396 @@
 [
-  {
-    "id": "cone",
-    "name": "Cone",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "Multi-channel speaker controller",
-    "summary": "Calibrate and control speaker systems from 2.0 up to 7.1.4, with a simple interface, powerful processing and a dedicated iPad remote.",
-    "features": [
-      "Speaker systems from 2.0 to 7.1.4",
-      "Calibration and room tuning",
-      "Cone Remote for iPad moves control off the computer screen",
-      "Multiple iPads can connect to one Mac"
-    ],
-    "version": "3.6.68",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Cone-Installer.pkg",
-    "download_label": "Download",
-    "support": "../cone-support.html"
-  },
-  {
-    "id": "channel",
-    "name": "Channel",
-    "kind": "Pro Tools plug-in",
-    "color": "#9b6dff",
-    "tagline": "The whole channel strip in one insert",
-    "summary": "A complete processing chain for Pro Tools in a single insert: EQ, compressor and de-esser, tuned for dialogue and post.",
-    "features": [
-      "EQ",
-      "Compressor",
-      "De-esser",
-      "Tuned for dialogue and post"
-    ],
-    "version": "1.9.1",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Channel-Installer.pkg",
-    "download_label": "Download",
-    "support": "https://lewsapps.com/channel-support.html"
-  },
-  {
-    "id": "conduit",
-    "name": "Conduit",
-    "kind": "Pro Tools plug-in",
-    "color": "#9b6dff",
-    "tagline": "Send and return insert for Pro Tools",
-    "summary": "Route named audio outputs to external apps without aux I/Os, and return audio from external apps with as many channels as you need.",
-    "features": [
-      "Conduit Send and Conduit Return inserts",
-      "Appears as an input/output to Core Audio apps",
-      "No aux I/Os required",
-      "Any channel count"
-    ],
-    "version": "1.0.23",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Conduit-Installer.pkg",
-    "download_label": "Download",
-    "support": "https://lewsapps.com/conduit-support.html"
-  },
-  {
-    "id": "neural",
-    "name": "Neural",
-    "kind": "Pro Tools plug-in",
-    "color": "#9b6dff",
-    "tagline": "Neural noise reduction",
-    "summary": "Neural-network noise reduction for dialogue. Pull the noise down and keep the voice clean and natural.",
-    "features": [
-      "Neural-network noise reduction engine",
-      "Noise Level control in dB, with a separate Dialogue control",
-      "Built for dialogue, voice-over and ADR"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Neural-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Neural%20Support"
-  },
-  {
-    "id": "fill",
-    "name": "Fill",
-    "kind": "Pro Tools plug-in",
-    "color": "#9b6dff",
-    "tagline": "Room tone from dialogue",
-    "summary": "Room tone from a dialogue region in AudioSuite. Fill takes the words out and gives you the room's own steady air tone.",
-    "features": [
-      "Tone only: steady air tone, without words or movement",
-      "Tone with movement: keeps the room, fills the words with its own pauses",
-      "Mono to 7.1.4, AudioSuite"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Fill-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Fill%20Support"
-  },
-  {
-    "id": "gauge",
-    "name": "Gauge",
-    "kind": "Pro Tools plug-in",
-    "color": "#9b6dff",
-    "tagline": "Loudness meter",
-    "summary": "Integrated loudness, true peak and short-term levels, right on the track.",
-    "features": [
-      "Integrated loudness (LKFS)",
-      "True peak",
-      "Short-term loudness"
-    ],
-    "version": "1.0.9",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Gauge-Installer.pkg",
-    "download_label": "Download",
-    "support": "https://lewsapps.com/gauge-support.html"
-  },
-  {
-    "id": "measure",
-    "name": "Measure",
-    "kind": "Plug-in + Mac app",
-    "color": "#9b6dff",
-    "tagline": "Meter bridge for Pro Tools",
-    "summary": "A meter bridge for Pro Tools. Put the plug-in on any track and its meters appear on the bridge, full screen on a second display, an iPad or another Mac.",
-    "features": [
-      "Mono up to 7.1.4 per track, named from Pro Tools",
-      "Peak, RMS, VU, PPM and K-meters, with clip lights",
-      "Colours, sizes, rows and saved layouts",
-      "Works across the network, including iPads and browsers"
-    ],
-    "version": "1.3",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Measure-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Measure%20Support"
-  },
-  {
-    "id": "chamber",
-    "name": "Chamber",
-    "kind": "Pro Tools plug-in",
-    "color": "#9b6dff",
-    "tagline": "Multichannel reverb",
-    "summary": "Multichannel reverb from mono to 7.1.4, with algorithmic and convolution engines for dialogue placement and music and effects tails.",
-    "features": [
-      "Algorithmic and convolution reverb, mono to 7.1.4",
-      "Impulse response browser with room pictures, multi-file surround rooms and speaker positions",
-      "Quick preset slots for fast recall"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Chamber-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Chamber%20Support"
-  },
-  {
-    "id": "paddle",
-    "name": "Paddle",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "PEC/Direct controller for Pro Tools",
-    "summary": "Arming and input/output switching for Pro Tools, with routing of arming to one or many print master tracks.",
-    "features": [
-      "PEC/Direct switching and arming",
-      "Route arming to one or many print masters",
-      "iPad interface over the local network",
-      "As many computers or iPads as you need",
-      "Finds Pro Tools automatically"
-    ],
-    "version": "1.61",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Paddle-Installer.pkg",
-    "download_label": "Download",
-    "support": "https://lewsapps.com/paddle-support.html"
-  },
-  {
-    "id": "cone-visualizer",
-    "name": "Cone Visualizer",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "Sound as art",
-    "summary": "An artistic representation of sound, from Cone. Watch your audio come to life, or use it as a screen saver.",
-    "features": [
-      "Artistic, moving visuals drawn from your sound",
-      "Works as a screen saver",
-      "Companion to Cone"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Cone-Visualizer-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Cone%20Visualizer%20Support"
-  },
-  {
-    "id": "silencer",
-    "name": "Silencer",
-    "kind": "Pro Tools plug-in",
-    "color": "#9b6dff",
-    "tagline": "Mute or dim, by key or MIDI",
-    "summary": "Mute or dim a track from a keystroke or MIDI command, with latch or momentary modes and toggle and reverse combinations.",
-    "features": [
-      "Mute or dim",
-      "Keystroke or MIDI trigger",
-      "Latch or momentary",
-      "Toggle and reverse combinations"
-    ],
-    "version": "1.0.4",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Silencer-Installer.pkg",
-    "download_label": "Download",
-    "support": "https://lewsapps.com/silencer-support.html"
-  },
-  {
-    "id": "pink",
-    "name": "Pink",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "Pink noise test generator",
-    "summary": "A pink noise test generator for checking speakers and signal paths, with an On button for every output channel.",
-    "features": [
-      "An On button for each channel of the output device",
-      "Level from -60 to -10 dBFS, All On / All Off",
-      "Solo and step through channels by hand or automatically"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Pink-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Pink%20Support"
-  },
-  {
-    "id": "specs",
-    "name": "Specs",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "Video file inspector",
-    "summary": "Drop in a video file and see its specs at a glance: codec, resolution, frame rate, timecode, audio and more. Reads DNxHD/DNxHR, ProRes and MXF.",
-    "features": [
-      "Codec, resolution, frame rate, scan, colour and bit rate",
-      "Start timecode, drop/non-drop, reel and clip name",
-      "Audio tracks, channels, bit depth and sample rate",
-      "Copy Specs for one file or a whole list"
-    ],
-    "version": "1.2",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Specs-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Specs%20Support"
-  },
-  {
-    "id": "crop",
-    "name": "Crop",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "Trim a video without re-encoding",
-    "summary": "Set an In and Out and save a new, shorter file in the same format, with no re-encode and no quality loss. Works with DNx, ProRes and Avid MXF.",
-    "features": [
-      "DNxHD/DNxHR, ProRes, H.264 and HEVC in .mov/.mp4, plus Avid MXF",
-      "Frame-accurate for DNx and ProRes; keeps the original start timecode",
-      "Pro version with timecode fields and J/K/L; Crop Simple with drag handles",
-      "The new file is only as large as the part you keep"
-    ],
-    "version": "1.0.2",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Crop-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Crop%20Support"
-  },
-  {
-    "id": "claudester",
-    "name": "Claudester",
-    "kind": "Mac + Windows app",
-    "color": "#9b6dff",
-    "tagline": "Your Claude chats, in order",
-    "summary": "Your claude.ai chats and tasks in alphabetical order or by date, with folders, search and an A–Z jump bar. What you pick opens right alongside.",
-    "features": [
-      "Chats and tasks A–Z or by date, with an A–Z jump bar",
-      "Your own folders and search",
-      "Archived items, chat deleting and CSV export",
-      "Runs on Mac and Windows; 3-day trial, then one licence per computer"
-    ],
-    "version": "2.1",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Claudester-Installer.pkg",
-    "download_label": "Download",
-    "downloads": [
-      {
-        "label": "Mac",
-        "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Claudester-Installer.pkg"
-      },
-      {
-        "label": "Windows",
-        "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Claudester-Windows.exe"
-      }
-    ],
-    "req": "macOS 13 or later · Windows 10 or 11",
-    "requires": "macOS 13 Ventura or later, or Windows 10/11",
-    "runs_on": "Apple silicon, Intel or Windows PCs",
-    "support": "mailto:lew@parabolicny.com?subject=Claudester%20Support",
-    "hide_others": true
-  },
-  {
-    "id": "ferry",
-    "name": "Ferry",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "Backup and synchronization",
-    "summary": "Back up and synchronize your files to local and external drives, network shares or another Mac on your network.",
-    "features": [
-      "One-way backup, mirror and versioned archive",
-      "Local and external drives, network shares (SMB/AFP) or another Mac over your network",
-      "Pro version, plus a simple one-button version"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Ferry-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Ferry%20Support"
-  },
-  {
-    "id": "trigger",
-    "name": "Trigger",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "Hotkeys and macros",
-    "summary": "Press one key combination and Trigger sends another key command, or a whole series of keystrokes, to any Mac app.",
-    "features": [
-      "Remap any key combination to another key command",
-      "Fire a series of keystrokes from one shortcut",
-      "Works with any Mac app"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Trigger-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Trigger%20Support"
-  },
-  {
-    "id": "shuttle",
-    "name": "Shuttle",
-    "kind": "Mac app",
-    "color": "#9b6dff",
-    "tagline": "Avid Media Composer remote",
-    "summary": "Control Avid Media Composer's transport remotely from an iPad or a web page.",
-    "features": [
-      "Remote transport control for Avid Media Composer",
-      "Controls on an iPad or any web browser",
-      "No extra hardware needed"
-    ],
-    "version": "1.0",
-    "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Shuttle-Installer.pkg",
-    "download_label": "Download",
-    "support": "mailto:lew@parabolicny.com?subject=Shuttle%20Support"
-  }
+ {
+  "id": "cone",
+  "name": "Cone",
+  "kind": "Mac app",
+  "color": "#9b6dff",
+  "tagline": "Multi-channel speaker controller",
+  "summary": "Calibrate and control speaker systems from 2.0 up to 7.1.4, with a simple interface, powerful processing and a dedicated iPad remote.",
+  "features": [
+   "Speaker systems from 2.0 to 7.1.4",
+   "Calibration and room tuning",
+   "Cone Remote for iPad moves control off the computer screen",
+   "Multiple iPads can connect to one Mac"
+  ],
+  "version": "3.6.68",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Cone-Installer.pkg",
+  "download_label": "Download",
+  "support": "../cone-support.html"
+ },
+ {
+  "id": "channel",
+  "name": "Channel",
+  "kind": "Pro Tools plug-in",
+  "color": "#9b6dff",
+  "tagline": "The whole channel strip in one insert",
+  "summary": "A complete processing chain for Pro Tools in a single insert: EQ, compressor and de-esser, tuned for dialogue and post.",
+  "features": [
+   "EQ",
+   "Compressor",
+   "De-esser",
+   "Tuned for dialogue and post"
+  ],
+  "version": "1.9.1",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Channel-Installer.pkg",
+  "download_label": "Download",
+  "support": "https://lewsapps.com/channel-support.html"
+ },
+ {
+  "id": "conduit",
+  "name": "Conduit",
+  "kind": "Pro Tools plug-in",
+  "color": "#9b6dff",
+  "tagline": "Send and return insert for Pro Tools",
+  "summary": "Route named audio outputs to external apps without aux I/Os, and return audio from external apps with as many channels as you need.",
+  "features": [
+   "Conduit Send and Conduit Return inserts",
+   "Appears as an input/output to Core Audio apps",
+   "No aux I/Os required",
+   "Any channel count"
+  ],
+  "version": "1.0.23",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Conduit-Installer.pkg",
+  "download_label": "Download",
+  "support": "https://lewsapps.com/conduit-support.html"
+ },
+ {
+  "id": "transmitter-network",
+  "name": "Transmitter Network",
+  "kind": "Plug-ins + Mac apps",
+  "color": "#9b6dff",
+  "tagline": "Audio between Macs on your network",
+  "summary": "Pass up to 64 channels of audio between Macs on the local network, such as a video computer and an audio computer, kept in step to the sample.",
+  "features": [
+   "Send and Receiver plug-ins for Pro Tools, up to 64 channels on one link",
+   "Free Receiver app plays the audio out any Mac",
+   "Network IO: a 64-in, 64-out sound device Pro Tools can use as its Playback Engine",
+   "Send app passes other apps' audio to receivers on the network"
+  ],
+  "version": "0.3.8",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Network-Plug-ins-Installer.pkg",
+  "download_label": "Download",
+  "downloads": [
+   {
+    "label": "Plug-ins",
+    "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Network-Plug-ins-Installer.pkg"
+   },
+   {
+    "label": "Receiver app (free)",
+    "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Network-Receiver-Installer.pkg"
+   },
+   {
+    "label": "Network IO",
+    "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Network-IO-Installer.pkg"
+   },
+   {
+    "label": "Send app",
+    "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Network-Send-Installer.pkg"
+   }
+  ],
+  "support": "mailto:lew@parabolicny.com?subject=Transmitter%20Network%20Support"
+ },
+ {
+  "id": "transmitter-timecode",
+  "name": "Transmitter Timecode",
+  "kind": "Plug-in + Mac app",
+  "color": "#9b6dff",
+  "tagline": "Pro Tools timecode over the network",
+  "summary": "Sends Pro Tools' transport and timecode over the local network, so Transmitter's file player, or another Mac's Pro Tools, plays, stops and locates with it.",
+  "features": [
+   "Put it on any track; the audio passes through untouched",
+   "Transmitter's file player chases it, found automatically on the network",
+   "Free Receiver app turns it into MTC for a second Mac's Pro Tools",
+   "Offset control for picture that's early or late"
+  ],
+  "version": "1.0.4",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Timecode-Installer.pkg",
+  "download_label": "Download",
+  "downloads": [
+   {
+    "label": "Plug-in",
+    "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Timecode-Installer.pkg"
+   },
+   {
+    "label": "Receiver app (free)",
+    "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Timecode-Receiver-Installer.pkg"
+   }
+  ],
+  "support": "mailto:lew@parabolicny.com?subject=Transmitter%20Timecode%20Support"
+ },
+ {
+  "id": "neural",
+  "name": "Neural",
+  "kind": "Pro Tools plug-in",
+  "color": "#9b6dff",
+  "tagline": "Neural noise reduction",
+  "summary": "Neural-network noise reduction for dialogue. Pull the noise down and keep the voice clean and natural.",
+  "features": [
+   "Neural-network noise reduction engine",
+   "Noise Level control in dB, with a separate Dialogue control",
+   "Built for dialogue, voice-over and ADR"
+  ],
+  "version": "1.0",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Neural-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Neural%20Support"
+ },
+ {
+  "id": "fill",
+  "name": "Fill",
+  "kind": "Pro Tools plug-in",
+  "color": "#9b6dff",
+  "tagline": "Room tone from dialogue",
+  "summary": "Room tone from a dialogue region in AudioSuite. Fill takes the words out and gives you the room's own steady air tone.",
+  "features": [
+   "Tone only: steady air tone, without words or movement",
+   "Tone with movement: keeps the room, fills the words with its own pauses",
+   "Mono to 7.1.4, AudioSuite"
+  ],
+  "version": "1.0",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Fill-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Fill%20Support"
+ },
+ {
+  "id": "gauge",
+  "name": "Gauge",
+  "kind": "Pro Tools plug-in",
+  "color": "#9b6dff",
+  "tagline": "Loudness meter",
+  "summary": "Integrated loudness, true peak and short-term levels, right on the track.",
+  "features": [
+   "Integrated loudness (LKFS)",
+   "True peak",
+   "Short-term loudness"
+  ],
+  "version": "1.0.9",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Gauge-Installer.pkg",
+  "download_label": "Download",
+  "support": "https://lewsapps.com/gauge-support.html"
+ },
+ {
+  "id": "measure",
+  "name": "Measure",
+  "kind": "Plug-in + Mac app",
+  "color": "#9b6dff",
+  "tagline": "Meter bridge for Pro Tools",
+  "summary": "A meter bridge for Pro Tools. Put the plug-in on any track and its meters appear on the bridge, full screen on a second display, an iPad or another Mac.",
+  "features": [
+   "Mono up to 7.1.4 per track, named from Pro Tools",
+   "Peak, RMS, VU, PPM and K-meters, with clip lights",
+   "Colours, sizes, rows and saved layouts",
+   "Works across the network, including iPads and browsers"
+  ],
+  "version": "1.3",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Measure-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Measure%20Support"
+ },
+ {
+  "id": "chamber",
+  "name": "Chamber",
+  "kind": "Pro Tools plug-in",
+  "color": "#9b6dff",
+  "tagline": "Multichannel reverb",
+  "summary": "Multichannel reverb from mono to 7.1.4, with algorithmic and convolution engines for dialogue placement and music and effects tails.",
+  "features": [
+   "Algorithmic and convolution reverb, mono to 7.1.4",
+   "Impulse response browser with room pictures, multi-file surround rooms and speaker positions",
+   "Quick preset slots for fast recall"
+  ],
+  "version": "1.0",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Chamber-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Chamber%20Support"
+ },
+ {
+  "id": "paddle",
+  "name": "Paddle",
+  "kind": "Mac app",
+  "color": "#9b6dff",
+  "tagline": "PEC/Direct controller for Pro Tools",
+  "summary": "Arming and input/output switching for Pro Tools, with routing of arming to one or many print master tracks.",
+  "features": [
+   "PEC/Direct switching and arming",
+   "Route arming to one or many print masters",
+   "iPad interface over the local network",
+   "As many computers or iPads as you need",
+   "Finds Pro Tools automatically"
+  ],
+  "version": "1.61",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Paddle-Installer.pkg",
+  "download_label": "Download",
+  "support": "https://lewsapps.com/paddle-support.html"
+ },
+ {
+  "id": "cone-visualizer",
+  "name": "Cone Visualizer",
+  "kind": "Mac app",
+  "color": "#9b6dff",
+  "tagline": "Sound as art",
+  "summary": "An artistic representation of sound, from Cone. Watch your audio come to life, or use it as a screen saver.",
+  "features": [
+   "Artistic, moving visuals drawn from your sound",
+   "Works as a screen saver",
+   "Companion to Cone"
+  ],
+  "version": "1.0",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Cone-Visualizer-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Cone%20Visualizer%20Support"
+ },
+ {
+  "id": "silencer",
+  "name": "Silencer",
+  "kind": "Pro Tools plug-in",
+  "color": "#9b6dff",
+  "tagline": "Mute or dim, by key or MIDI",
+  "summary": "Mute or dim a track from a keystroke or MIDI command, with latch or momentary modes and toggle and reverse combinations.",
+  "features": [
+   "Mute or dim",
+   "Keystroke or MIDI trigger",
+   "Latch or momentary",
+   "Toggle and reverse combinations"
+  ],
+  "version": "1.0.4",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Silencer-Installer.pkg",
+  "download_label": "Download",
+  "support": "https://lewsapps.com/silencer-support.html"
+ },
+ {
+  "id": "pink",
+  "name": "Pink",
+  "kind": "Mac app",
+  "color": "#9b6dff",
+  "tagline": "Pink noise test generator",
+  "summary": "A pink noise test generator for checking speakers and signal paths, with an On button for every output channel.",
+  "features": [
+   "An On button for each channel of the output device",
+   "Level from -60 to -10 dBFS, All On / All Off",
+   "Solo and step through channels by hand or automatically"
+  ],
+  "version": "1.0",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Pink-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Pink%20Support"
+ },
+ {
+  "id": "specs",
+  "name": "Specs",
+  "kind": "Mac app",
+  "color": "#9b6dff",
+  "tagline": "Video file inspector",
+  "summary": "Drop in a video file and see its specs at a glance: codec, resolution, frame rate, timecode, audio and more. Reads DNxHD/DNxHR, ProRes and MXF.",
+  "features": [
+   "Codec, resolution, frame rate, scan, colour and bit rate",
+   "Start timecode, drop/non-drop, reel and clip name",
+   "Audio tracks, channels, bit depth and sample rate",
+   "Copy Specs for one file or a whole list"
+  ],
+  "version": "1.2",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Specs-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Specs%20Support"
+ },
+ {
+  "id": "crop",
+  "name": "Crop",
+  "kind": "Mac app",
+  "color": "#9b6dff",
+  "tagline": "Trim a video without re-encoding",
+  "summary": "Set an In and Out and save a new, shorter file in the same format, with no re-encode and no quality loss. Works with DNx, ProRes and Avid MXF.",
+  "features": [
+   "DNxHD/DNxHR, ProRes, H.264 and HEVC in .mov/.mp4, plus Avid MXF",
+   "Frame-accurate for DNx and ProRes; keeps the original start timecode",
+   "Pro version with timecode fields and J/K/L; Crop Simple with drag handles",
+   "The new file is only as large as the part you keep"
+  ],
+  "version": "1.0.2",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Crop-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Crop%20Support"
+ },
+ {
+  "id": "claudester",
+  "name": "Claudester",
+  "kind": "Mac + Windows app",
+  "color": "#9b6dff",
+  "tagline": "Your Claude chats, in order",
+  "summary": "Your claude.ai chats and tasks in alphabetical order or by date, with folders, search and an A–Z jump bar. What you pick opens right alongside.",
+  "features": [
+   "Chats and tasks A–Z or by date, with an A–Z jump bar",
+   "Your own folders and search",
+   "Archived items, chat deleting and CSV export",
+   "Runs on Mac and Windows; 3-day trial, then one licence per computer"
+  ],
+  "version": "2.1",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Claudester-Installer.pkg",
+  "download_label": "Download",
+  "downloads": [
+   {
+    "label": "Mac",
+    "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Claudester-Installer.pkg"
+   },
+   {
+    "label": "Windows",
+    "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Claudester-Windows.exe"
+   }
+  ],
+  "req": "macOS 13 or later · Windows 10 or 11",
+  "requires": "macOS 13 Ventura or later, or Windows 10/11",
+  "runs_on": "Apple silicon, Intel or Windows PCs",
+  "support": "mailto:lew@parabolicny.com?subject=Claudester%20Support",
+  "hide_others": true
+ },
+ {
+  "id": "ferry",
+  "name": "Ferry",
+  "kind": "Mac app",
+  "color": "#9b6dff",
+  "tagline": "Backup and synchronization",
+  "summary": "Back up and synchronize your files to local and external drives, network shares or another Mac on your network.",
+  "features": [
+   "One-way backup, mirror and versioned archive",
+   "Local and external drives, network shares (SMB/AFP) or another Mac over your network",
+   "Pro version, plus a simple one-button version"
+  ],
+  "version": "1.0",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Ferry-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Ferry%20Support"
+ },
+ {
+  "id": "trigger",
+  "name": "Trigger",
+  "kind": "Mac app",
+  "color": "#9b6dff",
+  "tagline": "Hotkeys and macros",
+  "summary": "Press one key combination and Trigger sends another key command, or a whole series of keystrokes, to any Mac app.",
+  "features": [
+   "Remap any key combination to another key command",
+   "Fire a series of keystrokes from one shortcut",
+   "Works with any Mac app"
+  ],
+  "version": "1.0",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Trigger-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Trigger%20Support"
+ },
+ {
+  "id": "shuttle",
+  "name": "Shuttle",
+  "kind": "Mac app",
+  "color": "#9b6dff",
+  "tagline": "Avid Media Composer remote",
+  "summary": "Control Avid Media Composer's transport remotely from an iPad or a web page.",
+  "features": [
+   "Remote transport control for Avid Media Composer",
+   "Controls on an iPad or any web browser",
+   "No extra hardware needed"
+  ],
+  "version": "1.0",
+  "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Shuttle-Installer.pkg",
+  "download_label": "Download",
+  "support": "mailto:lew@parabolicny.com?subject=Shuttle%20Support"
+ }
 ]
