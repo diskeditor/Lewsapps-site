@@ -61,12 +61,12 @@
   "tagline": "Audio between Macs on your network",
   "summary": "Pass up to 64 channels of audio between Macs on the local network, such as a video computer and an audio computer, kept in step to the sample.",
   "features": [
-   "One installer: Send/Receive plug-ins for Pro Tools, the free Receiver app and the Pro Tools Playback Engine",
+   "One installer: Send/Receive plug-ins for Pro Tools, the free Receiver app and the Transmitter Network Engine",
    "Up to 64 channels on one link, kept in step to the sample",
    "Free Receiver app plays the audio out any Mac",
-   "Pro Tools Playback Engine: a 64-in, 64-out sound device for Pro Tools, sending and receiving over the network"
+   "Transmitter Network Engine: a 64-in, 64-out sound device for Pro Tools, sending and receiving over the network"
   ],
-  "version": "0.4.4",
+  "version": "0.6.1",
   "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Network-Installer.pkg",
   "download_label": "Download",
   "support": "mailto:lew@parabolicny.com?subject=Transmitter%20Network%20Support"
