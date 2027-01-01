@@ -79,24 +79,15 @@
   "tagline": "Pro Tools timecode over the network",
   "summary": "Sends Pro Tools' transport and timecode over the local network, so Transmitter's file player, or another Mac's Pro Tools, plays, stops and locates with it.",
   "features": [
+   "One installer: the Pro Tools plug-in and the free Receiver app",
    "Put it on any track; the audio passes through untouched",
    "Transmitter's file player chases it, found automatically on the network",
    "Free Receiver app turns it into MTC for a second Mac's Pro Tools",
    "Offset control for picture that's early or late"
   ],
-  "version": "1.0.4",
+  "version": "1.0.5",
   "download": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Timecode-Installer.pkg",
   "download_label": "Download",
-  "downloads": [
-   {
-    "label": "Plug-in",
-    "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Timecode-Installer.pkg"
-   },
-   {
-    "label": "Receiver app (free)",
-    "url": "https://lews-apps.nyc3.digitaloceanspaces.com/Transmitter-Timecode-Receiver-Installer.pkg"
-   }
-  ],
   "support": "mailto:lew@parabolicny.com?subject=Transmitter%20Timecode%20Support"
  },
  {
